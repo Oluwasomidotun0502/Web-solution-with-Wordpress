@@ -1,0 +1,22 @@
+Add your rules:
+
+# Node modules
+**/node_modules/
+
+# Environment files
+*.env
+
+# Docker secrets
+**/secrets/
+**/credentials.json
+
+# Logs
+*.log
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
